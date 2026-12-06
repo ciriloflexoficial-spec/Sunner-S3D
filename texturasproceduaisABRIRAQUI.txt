@@ -1,0 +1,7 @@
+🎨 Texturas Procedurais (TextureCatalog)
+
+O Sunner S3D conta com um gerador de texturas nativo, sem precisar baixar nenhuma imagem externa. São 16 texturas geradas matematicamente via Canvas 2D em tempo real, o que garante que o app continue sendo um arquivo único e portátil.
+
+· Categorias: Terra (Areia, Argila), Pedra (Tijolo, Concreto, Musgo), Vegetal (Grama, Folha), Madeira (Casca, Tronco), Líquido (Água, Gelo), Metal (Polido, Enferrujado) e Tecido.
+· Parâmetros Ajustáveis: Cada textura possui controles de cor base (c1, c2, c3), escala de repetição, rugosidade e intensidade de detalhes.
+· Tileável por Natureza: O código usa matemática de ruído periódico (Value Noise e Worley) para garantir que as texturas se repitam perfeitamente sem emendas visíveis.
