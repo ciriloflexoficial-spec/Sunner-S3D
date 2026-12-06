@@ -1,0 +1,8 @@
+💧 Sistema de Fluidos e Física (Cannon.js)
+
+Diferente de modeladores tradicionais, o Sunner permite transformar qualquer sólido em líquido instantaneamente. O sistema roda em tempo real no navegador, com física de partículas integrada.
+
+· Transformação Sólido -> Líquido: Pegue qualquer modelo (cubo, esfera, modelo gerado por IA) e assista ele derreter, cair e se espalhar pelo chão.
+· Modos de Líquido: É possível gerar "Oceanos" (planos de água parada), "Caixas" (líquido preenchendo o volume de um objeto) ou "Cachoeiras".
+· Parâmetros Físicos: Controle de viscosidade (de água a lava), densidade, velocidade de emissão, vento (direção e força) e ondas na superfície.
+· Presets e Renderização: Suporte a congelamento (transformar o líquido de volta em sólido) e emissão de luz (ideal para criar Lava ou Neon com shaders).
