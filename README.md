@@ -1,37 +1,50 @@
 # 🎨 Sunner S3D — Modelador 3D Web
 
-O **Sunner S3D** é um software de modelagem 3D leve, moderno e totalmente funcional que roda diretamente no navegador, sem necessidade de instalação ou configuração complexa. Desenvolvido como uma alternativa acessível e rápida para criação e edição de cenas 3D em qualquer dispositivo.
+O **Sunner S3D** é um modelador 3D experimental que roda no navegador, sem instalação. A versão pública atual é a **v58**, distribuída em um único arquivo HTML: [`sunner-s3d-v58.html`](sunner-s3d-v58.html).
 
----
+> ⚠️ **Status experimental:** o projeto está em desenvolvimento ativo. Para trabalho importante, salve/exporte o projeto com frequência e considere o Blender como ferramenta principal até uma versão estável.
 
-## ✨ Principais Recursos e Diferenciais
+## 🚀 Como abrir
 
-- **100% Web e Portátil:** Todo o sistema funciona em um único arquivo HTML (`sunner-s3d-v58.html`), permitindo abrir e modelar tanto no PC quanto no celular.
-- **Perfis de Desempenho e Compatibilidade:** Ajuste gráfico dinâmico com os modos **Automático**, **Compatibilidade**, **Médio** e **Alto**, garantindo fluidez desde máquinas mais modestas até setups mais potentes.
-- **Viewport 3D Interativa:** Renderização em tempo real com **Three.js**, câmera orbital, grade de referência, iluminação e sombras dinâmicas.
-- **Modo Objeto e Hierarquia:** Gerenciamento completo pelo **Esquema da cena** (Outliner) para organizar, selecionar e manipular elementos com facilidade.
-- **Ferramentas de Transformação:** Movimentação, rotação e escala precisas nos eixos **X, Y e Z**, além de duplicação e exclusão rápida de malhas.
-- **Criação de Primitivas:** Suporte para inserção imediata de cubos, esferas, cilindros, cones, toros e planos.
-- **Editor de Materiais:** Personalização de cores, rugosidade (*roughness*) e metalicidade (*metalness*) em tempo real.
+### Pela web
 
----
+Abra o arquivo [`index.html`](index.html) em uma hospedagem estática (por exemplo, GitHub Pages). Ele redireciona para a versão atual do modelador.
 
-## 🛠️ Tecnologias Utilizadas
+### No computador ou celular
 
-- **HTML5 & CSS3:** Interface escura profissional, responsiva e inspirada em estúdios de modelagem 3D.
-- **JavaScript (ES6+):** Lógica da aplicação, manipulação da cena e controles de ferramentas sem dependência de frameworks pesados.
-- **Three.js:** Motor gráfico WebGL responsável pela renderização 3D.
+1. Baixe [`sunner-s3d-v58.html`](sunner-s3d-v58.html).
+2. Abra o arquivo em um navegador moderno (Chrome, Edge, Firefox, Brave ou navegador mobile).
+3. Aguarde o carregamento das bibliotecas e comece a modelar.
 
----
+> O aplicativo é distribuído em um único HTML, mas ainda carrega Three.js, Cannon.js e o exportador GLB via CDN. Por isso, a primeira abertura precisa de internet.
 
-## 🚀 Como Usar
+## ✨ Principais recursos
 
-1. Baixe o arquivo `sunner-s3d-v58.html` deste repositório (ou clone o projeto).
-2. Dê um duplo clique no arquivo para abri-lo em qualquer navegador moderno (Chrome, Edge, Firefox, Brave ou navegadores mobile).
-3. Aguarde o carregamento do **Three.js** e comece a modelar imediatamente.
+- **Viewport 3D interativa** com Three.js, câmera orbital, grade, iluminação e sombras.
+- **Perfis de desempenho:** Automático, Compatibilidade, Médio e Alto.
+- **Hierarquia de cena (Outliner)** para organizar, selecionar, ocultar e renomear objetos.
+- **Transformações** de mover, rotacionar e escalar nos eixos X, Y e Z, com gizmos e multisseleção.
+- **Primitivas:** cubo, esfera, icosfera, cilindro, cone, toro, plano, cápsula e nó toroidal.
+- **Materiais PBR:** cor, rugosidade, metalicidade e estilos de shader.
+- **Texturas procedurais:** 16 texturas geradas por código, sem baixar imagens externas.
+- **Fluidos e física:** transformação de objetos em líquido, modos oceano/caixa/cachoeira e controles de viscosidade, vento e congelamento.
+- **Animação:** linha do tempo com keyframes de posição, rotação e escala.
+- **Assistente de IA:** geração de cenas por texto com provedores compatíveis configurados pelo usuário.
+- **Persistência e exportação:** autosave no navegador, projeto em JSON e exportação para formatos como GLB, OBJ e PNG.
 
----
+## 📚 Documentação
 
-## 📌 Status do Projeto
+- [`READMEV2.txt`](READMEV2.txt) — manual técnico detalhado. Ele menciona a V59, que ainda não é a versão pública deste repositório; use a v58 como referência do arquivo atual.
+- [`Fluidos3DABRIRAQUI.txt`](Fluidos3DABRIRAQUI.txt) — resumo do sistema de fluidos e física.
+- [`texturasproceduaisABRIRAQUI.txt`](texturasproceduaisABRIRAQUI.txt) — resumo das texturas procedurais.
 
-🚧 **Em desenvolvimento ativo (v58)** — Novas ferramentas, modificadores e melhorias de compatibilidade estão sendo adicionados continuamente.
+## 🛠️ Tecnologias
+
+- HTML5 e CSS3
+- JavaScript
+- Three.js (WebGL)
+- Cannon.js (física)
+
+## 📌 Status do projeto
+
+🚧 **Em desenvolvimento ativo (v58).** Novas ferramentas, correções e melhorias de compatibilidade estão sendo adicionadas continuamente.
